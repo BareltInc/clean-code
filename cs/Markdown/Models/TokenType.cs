@@ -1,3 +1,8 @@
 namespace Markdown.Models;
 
-public enum TokenType { Text, Underscore, DoubleUnderscore, Screening, HeaderMarker, Space, Newline, Eof }
+public enum TokenType
+{
+    Text,
+    Underscore,
+    DoubleUnderscore
+}
